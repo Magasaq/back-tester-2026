@@ -4,3 +4,13 @@ build
 log
 .claude
 CLAUDE.md
+
+# macOS
+.DS_Store
+
+# Data files (too large for git)
+data/
+*.zip
+
+# Task PDFs (local only)
+task_1.pdf
