@@ -10,6 +10,7 @@ include(cmake/GenerateVersionFile.cmake)
 
 add_subdirectory(src)
 add_subdirectory(config)
+add_subdirectory(HW_1)
 
 if(BUILD_TESTS)
     enable_testing()
